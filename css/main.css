@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    padding: 0;
+    margin: 0;
+    background-color: white;
+}
+
+#pagina {
+    margin: 5% 10% 5% 10%;
+    justify-content: center;
+    border-width: 100px
+}
+
+#Cabecalho {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: #3D4127;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 3px solid #BAC095;
+
+}
+
+#whoami {
+    display: grid;
+    place-items: center;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+
+
+
+
+#divFixed {
+    margin: 0;
+    padding: 0;
+    background-color: #3D4127;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    text-align: center;
+    opacity: 0.9;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+    font-family: "Inter", sans-serif;
+    color: aliceblue;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    line-height: 1.5;
+    font-family: "Inter", sans-serif;
+    color: aliceblue;
+}
+
+h2 {
+    border-width: 500px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+p{
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+
+#principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    gap: 20px;
+    background-color: #3D4127;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 3px solid #BAC095;
+}
+
+#Contato{
+    background-color: #3D4127;
+    border-top: 3px solid #BAC095;
+    padding: 20px;
+
+}
